@@ -20,7 +20,7 @@ def create_verification_ip(project_dir):
 		init_git = True
 
 	os.mkdir(project_dir)
-	os.mkdir(project_dir + '/doc')
+	os.mkdir(project_dir + '/docs')
 	os.mkdir(project_dir + '/ip')
 	os.mkdir(project_dir + '/lint')
 	os.mkdir(project_dir + '/src')
@@ -125,7 +125,7 @@ def create_digital_ip(project_dir, project_type):
 
 	os.mkdir(project_dir)
 	os.mkdir(project_dir + '/csr')
-	os.mkdir(project_dir + '/doc')
+	os.mkdir(project_dir + '/docs')
 	os.mkdir(project_dir + '/formal')
 	os.mkdir(project_dir + '/ip')
 	os.mkdir(project_dir + '/lint')
