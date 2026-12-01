@@ -37,7 +37,7 @@ export PINS_VER_LAYERS
 
 dataout/synth/$(RTL_TOP_NAME).v:
 	mkdir -p dataout/synth
-	$(YOSYS) -m slang -c ip/flows/yosys/asic.tcl -t -l dataout/synth/synth.log
+	$(YOSYS) -c ip/flows/yosys/asic.tcl -t -l dataout/synth/synth.log
 
 .PHONY: synth
 synth: dataout/synth/$(RTL_TOP_NAME).v

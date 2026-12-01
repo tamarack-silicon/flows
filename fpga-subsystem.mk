@@ -13,7 +13,7 @@ export FPGA_TOP_LEVEL
 # Synthesis
 dataout/synth/$(RTL_TOP_NAME).v:
 	mkdir -p dataout/synth
-	$(YOSYS) -m slang -c ip/flows/yosys/fpga.tcl
+	$(YOSYS) -c ip/flows/yosys/fpga.tcl
 
 .PHONY: synth
 synth: dataout/synth/$(RTL_TOP_NAME).v
